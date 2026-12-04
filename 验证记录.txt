@@ -1,0 +1,14 @@
+验证日期：2026-12-04
+
+目录结构：沿用 65636/naiwa-cursor，新增 tools 供重新构建和验证。
+install.cmd / restore.cmd：与下载的原仓库逐文件 SHA256 相同。
+install-cursors.ps1 / restore-cursors.ps1：与原仓库对比，仅将 NaiwaCursors 改名为 BearCursors。
+原奶蛙 17 张 PNG 和 17 个 CUR 均已替换为小熊版本。
+manifest.json 热点、尺寸、图案说明及状态映射表已同步更新。
+
+Windows LoadImageW / GetIconInfo：17 种状态 × 5 个尺寸，共 85 项通过。
+PNG 母版：17 张 256×256 RGBA，透明通道检查通过。
+原脚本实际恢复 Windows Aero 默认指针：通过。
+原脚本实际安装小熊主题：通过。
+实际安装的 17 个指针路径及文件 SHA256：与仓库内容全部一致。
+验证结束后保持启用小熊主题。
